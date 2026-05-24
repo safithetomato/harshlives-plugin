@@ -1,0 +1,23 @@
+name: 'HarshLivesS2'
+version: $version
+main: com.safi.harshLivesS2.HarshLivesS2
+api-version: '26.1'
+prefix: 'HARSHLIVESS2'
+authors: [ Safithetomat0 ]
+description: Build, Play , Trap and be the last player standing
+website: https://safi.pages.dev/
+commands:
+  lives:
+    description: Manage player lives
+  session:
+    description: Manage sessions
+  jsonfilemanager:
+    description: Manage JSON data
+  playtimemanager:
+    description: Manage playtime
+dependencies:
+  server:
+    CommandAPI:
+      load: BEFORE
+      required: true
+      join-classpath: true
